@@ -1,0 +1,5 @@
+EmployeeNo   Dept       PayRate   Exempt   HoursWorked  BasePay
+0101         HR         8.11      Y        49           397.39
+0722         IT         7.22      N        40           288.80
+1273         FIN        5.43      Y        39           211.77
+2584         MKT        6.74      N        45           303.30
